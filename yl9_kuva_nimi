@@ -1,0 +1,3 @@
+#!/bin/bash
+echo "Nimi: Kaspar Viilma"
+echo "Kursus: IT25"
